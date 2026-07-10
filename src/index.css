@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+body {
+  background: #f4eadf;
+  color: #1f1f1f;
+}
+
+/* HEADER “INSEGNA” */
+.header {
+  padding: 50px 20px;
+  background: #c0392b;
+  color: white;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 52px;
+  letter-spacing: -1px;
+}
+
+.sub {
+  margin-top: 5px;
+  opacity: 0.9;
+}
+
+.top {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 13px;
+  opacity: 0.9;
+  flex-wrap: wrap;
+}
+
+/* ACTIONS VICINE */
+.actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.actions a {
+  background: white;
+  color: #c0392b;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* BANDA INFO (QUI DÀ CARATTERE) */
+.band {
+  background: #1f1f1f;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+/* MENU COMPATTO */
+.menu {
+  padding: 30px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.menu h2 {
+  margin-bottom: 15px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item b {
+  display: block;
+  font-size: 16px;
+}
+
+.item p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.item span {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* STORY PIÙ “UMANA” */
+.story {
+  padding: 40px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.story h2 {
+  margin-bottom: 10px;
+}
+
+/* FOOTER MINIMALE */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
